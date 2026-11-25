@@ -1,0 +1,27 @@
+# Git
+.git
+.gitignore
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel environment files
+src/.env
+src/.env.*
+!src/.env.example
+
+# Dependencies
+src/vendor
+src/node_modules
+
+# Logs
+*.log
+src/storage/logs/*
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+.idea
+.vscode

@@ -1,0 +1,27 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel environment files
+src/.env
+src/.env.*
+!src/.env.example
+
+# Dependencies
+src/vendor/
+src/node_modules/
+
+# Laravel generated files
+src/storage/*.key
+src/storage/logs/*
+src/bootstrap/cache/*.php
+
+# Docker and logs
+*.log
+
+# IDE and system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
